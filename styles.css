@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    padding: 50px 55px;
+    background-color: #9cd8e7;
+    box-shadow: 0 0 20px rgba(5, 32, 124, 0.2);
+    border-radius: 20px;
+    text-align: center;
+    width: 340px;
+}
+
+.Contacto {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+h1 {
+    font-size: 35px;
+    color: #283629;
+}
+
+label {
+    color: #283629;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    padding: 17px 25px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    background-color: #65cfe9;
+    border: 2px solid #ffffff;
+    color: #283629;
+    outline: none;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #ffffff;
+}
+
+.boton {
+    font-size: 16px;
+    color: #ffffff;
+    border: 0;
+    border-radius: 25px;
+    background-color: #156f8a;
+    box-shadow: 0 0 20px rgba(59, 174, 250, 0.4);
+    cursor: pointer;
+    text-align: cent
+}
+
+.boton:hover {
+    background-color: #2275a5;
+}
+
+@media (max-width: 991px) {
+    body {
+        padding: 30px;
+    }
+
+    form {
+        padding: 50px 30px;
+        width: 100%;
+    }
+
+    input {
+        padding: 15px;
+    }
+}
